@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi there 👋
+I'm Sobhan Sabet.
 
-<!--
-**sobhansabet/SobhanSabet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 About Me
+Full-Stack Developer passionate about building clean, scalable, and useful software.
 
-Here are some ideas to get you started:
+Currently learning and improving my skills in Django and backend architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠 Tech Stack
+🌐 Web(with Django)
+🐍 Python
+🐘 PostgreSQL
+🗄 SQL Server
+🤖 Telegram Bot Development
+🖥 Windows Desktop Apps
+📫 Contact
+Email: sabsobhan9@gmail.com
+Telegram: @SOBHANSABET
+Instagram: sobhansabet_051 
+Building useful software, one commit at a time.
