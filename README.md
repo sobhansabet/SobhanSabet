@@ -1,11 +1,9 @@
 <table>
   <tr>
-    <td width="30%" align="center" valign="top">
-      <!-- تصویر پروفایل شما -->
-      <img src="لینک-عکس-شما" width="250" alt="Sobhan Sabet" style="border-radius: 50%;" />
+    <td width="30%" align="center" valign="top"> -
     </td>
     <td width="70%" valign="top">
-      <!-- متن‌های شما -->
+     -->
       <h2>Hi there 👋 I'm Sobhan Sabet.</h2>
       <p>🚀 <b>About Me</b><br>Full-Stack Developer passionate about building clean, scalable, and useful software.</p>
       <p>Currently learning and improving my skills in Django and backend architecture.</p>
